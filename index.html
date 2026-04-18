@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<script>(function(s){s.dataset.zone='10813840',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+<script src="https://5gvci.com/act/files/tag.min.js?z=10813805" data-cfasync="false" async></script>
+<script src="https://quge5.com/88/tag.min.js" data-zone="225377" async data-cfasync="false"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Decisio AI – smart choice (live AI)</title>
+    <!-- Feather Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <!-- Google Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        body {
+            background: #03050b;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 16px;
+        }
+
+        .app {
+            max-width: 480px;
+            width: 100%;
+            background: radial-gradient(ellipse at top, #12192c, #070b16);
+            border-radius: 48px 48px 32px 32px;
+            box-shadow: 0 30px 50px -10px #000000cc, 0 0 0 1px #2b3f70 inset;
+            padding: 24px 20px 32px 20px;
+            backdrop-filter: blur(2px);
+            position: relative;
+        }
+
+        .app-header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #ffffff, #b0cdff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+            margin-bottom: 6px;
+        }
+
+        .tagline {
+            color: #8f9fcb;
+            font-size: 0.95rem;
+            font-weight: 400;
+            border-left: 3px solid #3d8bff;
+            padding-left: 14px;
+            margin-bottom: 28px;
+        }
+
+        .mode-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .mode-tab {
+            background: #1c233b;
+            border: 1px solid #303d60;
+            border-radius: 40px;
+            padding: 10px 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #c7d3f0;
+            font-weight: 500;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            box-shadow: 0 6px 10px rgba(0,0,0,0.5);
+            flex: 0 1 auto;
+        }
+
+        .mode-tab i {
+            width: 18px;
+            height: 18px;
+            stroke: #c7d3f0;
+            transition: stroke 0.2s;
+        }
+
+        .mode-tab.active {
+            background: linear-gradient(145deg, #2b3f6b, #18233f);
+            border-color: #5290ff;
+            color: white;
+            box-shadow: 0 0 16px #1d6eff66, 0 4px 8px black;
+        }
+
+        .mode-tab.active i {
+            stroke: white;
+        }
+
+        .content-card {
+            background: rgba(16, 22, 40, 0.8);
+            backdrop-filter: blur(8px);
+            border-radius: 32px;
+            padding: 22px 18px;
+            border: 1px solid #31476f;
+            box-shadow: 0 16px 28px -12px black, 0 0 0 1px #5f7bbf1a inset;
+            transition: all 0.2s;
+        }
+
+        .field-label {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #a5b9e6;
+            font-size: 13px;
+            font-weight: 500;
+            margin-bottom: 8px;
+            letter-spacing: 0.3px;
+        }
+        .field-label i {
+            width: 16px;
+            height: 16px;
+        }
+
+        /* Mode description style */
+        .mode-description {
+            color: #7b8fc0;
+            font-size: 13px;
+            font-weight: 400;
+            margin-bottom: 18px;
+            line-height: 1.4;
+            padding-left: 4px;
+            border-left: 2px solid #3d7eff;
+            padding-left: 12px;
+        }
+
+        textarea, input {
+            width: 100%;
+            background: #0b1122;
+            border: 1.5px solid #253353;
+            border-radius: 24px;
+            padding: 16px 18px;
+            color: white;
+            font-size: 16px;
+            outline: none;
+            transition: 0.15s;
+            resize: vertical;
+            margin-bottom: 20px;
+            font-family: inherit;
+            box-shadow: inset 0 4px 8px #00000033;
+        }
+
+        textarea:focus, input:focus {
+            border-color: #3e7aff;
+            box-shadow: 0 0 0 3px #1d4fd833, inset 0 2px 5px black;
+        }
+
+        textarea::placeholder, input::placeholder {
+            color: #465d8c;
+            font-weight: 400;
+        }
+
+        .question-item {
+            margin-bottom: 20px;
+        }
+        .question-text {
+            color: #b6caff;
+            font-size: 15px;
+            font-weight: 500;
+            margin-bottom: 6px;
+            padding-left: 4px;
+        }
+
+        .option-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        .option-grid input {
+            margin-bottom: 0;
+            padding: 14px 12px;
+            font-size: 14px;
+        }
+
+        .btn {
+            background: linear-gradient(145deg, #263c62, #17213b);
+            border: none;
+            border-radius: 60px;
+            padding: 16px 24px;
+            font-size: 16px;
+            font-weight: 600;
+            color: white;
+            width: 100%;
+            text-align: center;
+            cursor: pointer;
+            box-shadow: 0 8px 0 #0b111e, 0 10px 20px #00000099;
+            transition: all 0.08s linear;
+            border: 1px solid #4460a0;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .btn i {
+            width: 18px;
+            height: 18px;
+        }
+        .btn:active {
+            transform: translateY(6px);
+            box-shadow: 0 2px 0 #0b111e, 0 8px 16px black;
+        }
+        .btn:disabled {
+            opacity: 0.6;
+            transform: translateY(4px);
+            box-shadow: 0 4px 0 #0b111e;
+            pointer-events: none;
+        }
+
+        .btn.secondary {
+            background: #1f2845;
+            box-shadow: 0 5px 0 #0c1121;
+            border-color: #38497a;
+        }
+
+        .result-block {
+            background: #0f182d;
+            border-radius: 24px;
+            padding: 18px;
+            border: 1px solid #39518a;
+            margin: 16px 0 8px;
+        }
+
+        .result-title {
+            color: #9ab3ff;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 8px;
+        }
+        .result-main {
+            color: #f0f6ff;
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+        .reason {
+            color: #b6c8ff;
+            font-size: 14px;
+            margin-top: 6px;
+        }
+
+        .option-compare {
+            background: #142039;
+            border-radius: 22px;
+            padding: 14px;
+            margin-bottom: 14px;
+            border-left: 5px solid #4f8cff;
+        }
+        .option-name {
+            font-weight: 700;
+            color: #d2e3ff;
+            margin-bottom: 8px;
+        }
+        .pros, .cons {
+            font-size: 14px;
+            padding-left: 10px;
+            margin: 4px 0;
+        }
+        .pros { color: #a0e0b0; }
+        .cons { color: #f9a8a8; }
+
+        .history-item {
+            background: #121d38;
+            border-radius: 22px;
+            padding: 16px;
+            margin-bottom: 12px;
+            border: 1px solid #314e86;
+        }
+        .history-mode {
+            color: #3e8aff;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        .history-decision {
+            color: white;
+            font-size: 16px;
+            font-weight: 500;
+            margin-bottom: 6px;
+        }
+        .history-meta {
+            color: #7f93c9;
+            font-size: 11px;
+        }
+
+        .flex-row {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .justify-end {
+            justify-content: flex-end;
+        }
+        .save-btn {
+            background: #2e3f63;
+            border: 1px solid #5780ff;
+            border-radius: 40px;
+            padding: 8px 18px;
+            color: white;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: background 0.15s;
+        }
+        .save-btn:hover {
+            background: #3b507a;
+        }
+
+        .micro-text {
+            color: #889fd3;
+            font-size: 13px;
+        }
+        .divider {
+            height: 1px;
+            background: #263862;
+            margin: 16px 0;
+        }
+        .text-center { text-align: center; }
+
+        .history-scroll {
+            max-height: 440px;
+            overflow-y: auto;
+            padding-right: 4px;
+        }
+        .history-scroll::-webkit-scrollbar {
+            width: 5px;
+        }
+        .history-scroll::-webkit-scrollbar-thumb {
+            background: #37538b;
+            border-radius: 10px;
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 18px;
+            height: 18px;
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 0.8s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        .toast {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            background: #1e2b48;
+            border: 1px solid #4f7fff;
+            border-radius: 40px;
+            padding: 12px 20px;
+            color: white;
+            font-size: 15px;
+            font-weight: 500;
+            text-align: center;
+            box-shadow: 0 10px 25px -5px #000000cc, 0 0 0 1px #2e4a9e inset;
+            backdrop-filter: blur(8px);
+            opacity: 0;
+            transform: translateY(10px);
+            transition: opacity 0.2s ease, transform 0.2s ease;
+            pointer-events: none;
+            z-index: 100;
+        }
+        .toast.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <div class="app" id="app">
+        <div class="app-header">
+            <h1>Decisio AI</h1>
+            <div class="tagline">Make smarter decisions instantly</div>
+        </div>
+
+        <!-- mode tabs -->
+        <div class="mode-tabs" id="modeTabs">
+            <div class="mode-tab active" data-mode="smart"><i data-feather="zap"></i> Smart</div>
+            <div class="mode-tab" data-mode="compare"><i data-feather="repeat"></i> Compare</div>
+            <div class="mode-tab" data-mode="quick"><i data-feather="clock"></i> Quick</div>
+            <div class="mode-tab" data-mode="clear"><i data-feather="trash-2"></i> Clean</div>
+            <div class="mode-tab" data-mode="history"><i data-feather="book"></i> History</div>
+        </div>
+
+        <!-- dynamic content -->
+        <div class="content-card" id="dynamicContent"></div>
+
+        <!-- Toast notification -->
+        <div id="toast" class="toast">Saved to history</div>
+    </div>
+
+    <script>
+        (function() {
+            const OPENROUTER_API_KEY = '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';
+            const STORAGE_KEY = 'decisio_history_v11';
+            let historyItems = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+            let currentMode = 'smart';
+
+            const toastEl = document.getElementById('toast');
+            function showToast(message) {
+                if (!toastEl) return;
+                toastEl.textContent = message;
+                toastEl.classList.add('show');
+                clearTimeout(window.toastTimer);
+                window.toastTimer = setTimeout(() => {
+                    toastEl.classList.remove('show');
+                }, 2000);
+            }
+
+            // Default initial states
+            const defaultSmart = { step: 'input', problem: '', questions: [], answers: [], result: null, loading: false };
+            const defaultCompare = { context: '', options: ['', '', '', '', '', ''], result: null, loading: false };
+            const defaultQuick = { query: '', result: '', loading: false };
+            const defaultClear = { thoughts: '', result: null, loading: false };
+
+            // Mutable states
+            let smart = { ...defaultSmart };
+            let compare = { ...defaultCompare };
+            let quick = { ...defaultQuick };
+            let clear = { ...defaultClear };
+
+            async function callOpenRouter(messages, systemMsg, temperature = 0.3, maxTokens = 500) {
+                const response = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': `Bearer ${OPENROUTER_API_KEY}`,
+                        'Content-Type': 'application/json',
+                        'HTTP-Referer': 'https://decisio.app',
+                        'X-Title': 'Decisio AI'
+                    },
+                    body: JSON.stringify({
+                        model: 'openai/gpt-3.5-turbo',
+                        messages: [
+                            { role: 'system', content: systemMsg },
+                            ...messages
+                        ],
+                        temperature: temperature,
+                        max_tokens: maxTokens
+                    })
+                });
+                if (!response.ok) {
+                    const err = await response.text();
+                    throw new Error(`API error: ${response.status} ${err}`);
+                }
+                const data = await response.json();
+                if (!data.choices || !data.choices.length) throw new Error('No response from AI');
+                return data.choices[0].message.content;
+            }
+
+            function saveToHistory(mode, input, outputSummary) {
+                const item = {
+                    id: Date.now() + '-' + Math.random().toString(36).substring(2,6),
+                    mode: mode,
+                    input: input.substring(0, 60) + (input.length > 60 ? '…' : ''),
+                    output: outputSummary.substring(0, 80) + (outputSummary.length > 80 ? '…' : ''),
+                    timestamp: new Date().toLocaleString('en-US', { hour: '2-digit', minute:'2-digit', day:'2-digit', month:'short' })
+                };
+                historyItems.unshift(item);
+                if (historyItems.length > 25) historyItems.pop();
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(historyItems));
+                if (currentMode === 'history') renderCurrentMode();
+            }
+
+            function resetSmart() {
+                smart = { step: 'input', problem: '', questions: [], answers: [], result: null, loading: false };
+            }
+            function resetCompare() {
+                compare = { context: '', options: ['', '', '', '', '', ''], result: null, loading: false };
+            }
+            function resetQuick() {
+                quick = { query: '', result: '', loading: false };
+            }
+            function resetClear() {
+                clear = { thoughts: '', result: null, loading: false };
+            }
+
+            // ---------- RENDERING WITH DESCRIPTIONS ----------
+            function renderSmart() {
+                let html = `<div class="field-label"><i data-feather="help-circle"></i> SMART DECISION</div>`;
+                html += `<div class="mode-description">Answer a few questions to get a clear, reasoned decision.</div>`;
+
+                if (smart.step === 'input') {
+                    html += `<textarea id="smartProblem" rows="3" placeholder="e.g., Should I switch careers? …">${smart.problem}</textarea>`;
+                    html += `<button class="btn" id="smartStart" ${smart.loading ? 'disabled' : ''}><i data-feather="arrow-right"></i> ${smart.loading ? 'Thinking...' : 'Start analysis'}</button>`;
+                } else if (smart.step === 'questions') {
+                    if (smart.questions && smart.questions.length) {
+                        smart.questions.forEach((q, idx) => {
+                            html += `<div class="question-item">`;
+                            html += `<div class="question-text">${q}</div>`;
+                            html += `<input type="text" id="smartAns${idx}" placeholder="Your answer" value="${smart.answers[idx] || ''}" />`;
+                            html += `</div>`;
+                        });
+                    } else {
+                        html += `<p class="micro-text">Loading questions...</p>`;
+                    }
+                    html += `<div class="flex-row">`;
+                    html += `<button class="btn secondary" id="smartBack" ${smart.loading ? 'disabled' : ''}><i data-feather="chevron-left"></i> Back</button>`;
+                    html += `<button class="btn" id="smartFinish" ${smart.loading ? 'disabled' : ''}><i data-feather="check-circle"></i> ${smart.loading ? 'Thinking...' : 'Get decision'}</button>`;
+                    html += `</div>`;
+                } else if (smart.step === 'result' && smart.result) {
+                    html += `<div class="result-block">`;
+                    html += `<div class="result-title">final decision</div>`;
+                    html += `<div class="result-main">${smart.result.decision || smart.result}</div>`;
+                    if (smart.result.reason) html += `<div class="reason">${smart.result.reason}</div>`;
+                    html += `<div class="flex-row justify-end" style="margin-top: 12px;">`;
+                    html += `<span class="save-btn" id="saveSmart"><i data-feather="bookmark"></i> Save</span>`;
+                    html += `</div></div>`;
+                    html += `<button class="btn secondary mt-2" id="smartNew"><i data-feather="rotate-cw"></i> New decision</button>`;
+                }
+
+                document.getElementById('dynamicContent').innerHTML = html;
+                feather.replace();
+                attachSmartListeners();
+            }
+
+            function attachSmartListeners() {
+                if (smart.step === 'input') {
+                    document.getElementById('smartProblem')?.addEventListener('input', e => smart.problem = e.target.value);
+                    document.getElementById('smartStart')?.addEventListener('click', async () => {
+                        if (!smart.problem.trim()) { alert('Please describe your situation'); return; }
+                        smart.loading = true;
+                        renderSmart();
+                        try {
+                            const system = "You are a decision assistant. Based on the user's problem, generate 2-3 very short follow-up questions (each under 10 words) to help clarify the decision. Output only the questions as a numbered list, one per line, no extra text.";
+                            const reply = await callOpenRouter([{ role: 'user', content: smart.problem }], system, 0.3, 200);
+                            const lines = reply.split('\n').map(l => l.replace(/^\d+\.\s*/, '').trim()).filter(l => l.length > 0);
+                            smart.questions = lines.slice(0,3);
+                            smart.answers = new Array(smart.questions.length).fill('');
+                            smart.step = 'questions';
+                        } catch (e) {
+                            console.error(e);
+                            alert('AI error: ' + e.message);
+                            smart.questions = ['What matters most?', 'Any constraints?', 'What feels right?'];
+                            smart.answers = ['', '', ''];
+                            smart.step = 'questions';
+                        } finally {
+                            smart.loading = false;
+                            renderSmart();
+                        }
+                    });
+                } else if (smart.step === 'questions') {
+                    if (smart.questions) {
+                        smart.questions.forEach((_, idx) => {
+                            document.getElementById(`smartAns${idx}`)?.addEventListener('input', e => smart.answers[idx] = e.target.value);
+                        });
+                    }
+                    document.getElementById('smartBack')?.addEventListener('click', () => { 
+                        smart.step = 'input'; 
+                        smart.questions = []; 
+                        smart.answers = []; 
+                        renderSmart(); 
+                    });
+                    document.getElementById('smartFinish')?.addEventListener('click', async () => {
+                        smart.loading = true;
+                        renderSmart();
+                        try {
+                            const system = "You are a decision assistant. Based on the user's problem and their answers to follow-up questions, provide a final decision and a one-sentence reason. Keep it concise, no symbols. Format: Decision: ... Reason: ...";
+                            const answersText = smart.answers.map((a,i) => `Q: ${smart.questions[i]} A: ${a}`).join('\n');
+                            const userMsg = `Problem: ${smart.problem}\n${answersText}`;
+                            const reply = await callOpenRouter([{ role: 'user', content: userMsg }], system, 0.3, 250);
+                            let decision = reply;
+                            let reason = '';
+                            if (reply.includes('Decision:') && reply.includes('Reason:')) {
+                                const parts = reply.split('Reason:');
+                                decision = parts[0].replace('Decision:', '').trim();
+                                reason = parts[1].trim();
+                            }
+                            smart.result = { decision, reason };
+                            smart.step = 'result';
+                        } catch (e) {
+                            console.error(e);
+                            alert('AI error: ' + e.message);
+                            smart.result = { decision: 'Take a small step.', reason: 'Clarity comes from action.' };
+                            smart.step = 'result';
+                        } finally {
+                            smart.loading = false;
+                            renderSmart();
+                        }
+                    });
+                } else if (smart.step === 'result') {
+                    document.getElementById('saveSmart')?.addEventListener('click', () => {
+                        saveToHistory('Smart', smart.problem, smart.result.decision);
+                        showToast('Saved to history');
+                    });
+                    document.getElementById('smartNew')?.addEventListener('click', () => {
+                        resetSmart();
+                        renderSmart();
+                    });
+                }
+            }
+
+            function renderCompare() {
+                let html = `<div class="field-label"><i data-feather="list"></i> COMPARE OPTIONS</div>`;
+                html += `<div class="mode-description">List up to 6 options and describe what you're comparing for tailored pros & cons.</div>`;
+                html += `<textarea id="compareContext" rows="2" placeholder="What are you comparing? (e.g., job offers, vacation spots, software tools)">${compare.context}</textarea>`;
+                html += `<div class="option-grid">`;
+                for (let i = 0; i < 6; i++) {
+                    html += `<input type="text" id="opt${i}" placeholder="Option ${i+1}" value="${compare.options[i] || ''}" />`;
+                }
+                html += `</div>`;
+                html += `<button class="btn" id="compareBtn" ${compare.loading ? 'disabled' : ''}><i data-feather="bar-chart-2"></i> ${compare.loading ? 'Thinking...' : 'Compare & recommend'}</button>`;
+
+                if (compare.result && compare.result.prosCons) {
+                    html += `<div class="result-block">`;
+                    compare.result.prosCons.forEach(pc => {
+                        html += `<div class="option-compare"><div class="option-name">${pc.option}</div><div class="pros">${pc.pros}</div><div class="cons">${pc.cons}</div></div>`;
+                    });
+                    html += `<div class="result-main" style="margin-top: 12px;">✅ ${compare.result.recommendation}</div>`;
+                    html += `<div class="flex-row justify-end" style="margin-top: 12px;">`;
+                    html += `<span class="save-btn" id="saveCompare"><i data-feather="bookmark"></i> Save</span>`;
+                    html += `</div></div>`;
+                }
+
+                document.getElementById('dynamicContent').innerHTML = html;
+                feather.replace();
+                attachCompareListeners();
+            }
+
+            function attachCompareListeners() {
+                document.getElementById('compareContext')?.addEventListener('input', e => compare.context = e.target.value);
+                for (let i = 0; i < 6; i++) {
+                    const inp = document.getElementById(`opt${i}`);
+                    if (inp) {
+                        inp.addEventListener('input', (e) => {
+                            compare.options[i] = e.target.value;
+                        });
+                    }
+                }
+                document.getElementById('compareBtn')?.addEventListener('click', async () => {
+                    const opts = compare.options.filter(o => o.trim() !== '');
+                    if (opts.length < 2) { alert('Enter at least two options'); return; }
+                    compare.loading = true;
+                    renderCompare();
+                    try {
+                        const system = "You are a comparison assistant. Output valid JSON only. Example: {\"options\":[{\"name\":\"...\",\"pro\":\"...\",\"con\":\"...\"}], \"recommendation\":\"...\"}. Keep pros/cons very short, one line each. Use the provided context to make the comparison relevant.";
+                        let userMsg = `Options:\n${opts.map((o,i)=>`${i+1}. ${o}`).join('\n')}`;
+                        if (compare.context.trim()) {
+                            userMsg = `Context: ${compare.context.trim()}\n\n` + userMsg;
+                        }
+                        const reply = await callOpenRouter([{ role: 'user', content: userMsg }], system, 0.2, 600);
+                        let parsed;
+                        try {
+                            parsed = JSON.parse(reply);
+                        } catch (e) {
+                            console.warn('JSON parse failed, using fallback', reply);
+                            parsed = { 
+                                options: opts.map(o => ({ name: o, pro: 'Consider this carefully', con: 'Weigh against others' })),
+                                recommendation: 'Weigh your priorities.' 
+                            };
+                        }
+                        compare.result = {
+                            prosCons: (parsed.options || []).map(o => ({ option: o.name, pros: '✓ ' + (o.pro || 'potential'), cons: '✗ ' + (o.con || 'tradeoff') })),
+                            recommendation: parsed.recommendation || 'No clear favorite.'
+                        };
+                    } catch (e) {
+                        console.error(e);
+                        alert('AI error: ' + e.message);
+                        compare.result = { 
+                            prosCons: opts.map(o => ({ option: o, pros: '✓ potential benefit', cons: '✗ possible drawback' })), 
+                            recommendation: 'Try the first option.' 
+                        };
+                    } finally {
+                        compare.loading = false;
+                        renderCompare();
+                    }
+                });
+                document.getElementById('saveCompare')?.addEventListener('click', () => {
+                    if (compare.result) {
+                        const opts = compare.options.filter(o => o.trim() !== '').join(', ');
+                        saveToHistory('Compare', opts, compare.result.recommendation);
+                        showToast('Saved to history');
+                    }
+                });
+            }
+
+            function renderQuick() {
+                let html = `<div class="field-label"><i data-feather="zap"></i> QUICK DECISION</div>`;
+                html += `<div class="mode-description">Get an instant yes/no or one-line answer to any question.</div>`;
+                html += `<input id="quickInput" placeholder="e.g., Take the offer?" value="${quick.query}" />`;
+                html += `<button class="btn" id="quickBtn" ${quick.loading ? 'disabled' : ''}><i data-feather="fast-forward"></i> ${quick.loading ? 'Thinking...' : 'Decide'}</button>`;
+
+                if (quick.result) {
+                    html += `<div class="result-block">`;
+                    html += `<div class="result-main">${quick.result}</div>`;
+                    html += `<div class="flex-row justify-end" style="margin-top: 12px;">`;
+                    html += `<span class="save-btn" id="saveQuick"><i data-feather="bookmark"></i> Save</span>`;
+                    html += `</div></div>`;
+                }
+
+                document.getElementById('dynamicContent').innerHTML = html;
+                feather.replace();
+                attachQuickListeners();
+            }
+
+            function attachQuickListeners() {
+                document.getElementById('quickInput')?.addEventListener('input', e => quick.query = e.target.value);
+                document.getElementById('quickBtn')?.addEventListener('click', async () => {
+                    if (!quick.query.trim()) { alert('Enter a question'); return; }
+                    quick.loading = true;
+                    renderQuick();
+                    try {
+                        const system = "You are a quick decision assistant. Give a very short, direct answer (one line) to the user's question. No extra text.";
+                        const reply = await callOpenRouter([{ role: 'user', content: quick.query }], system, 0.3, 100);
+                        quick.result = reply.trim();
+                    } catch (e) {
+                        console.error(e);
+                        alert('AI error: ' + e.message);
+                        quick.result = 'Trust your gut.';
+                    } finally {
+                        quick.loading = false;
+                        renderQuick();
+                    }
+                });
+                document.getElementById('saveQuick')?.addEventListener('click', () => {
+                    saveToHistory('Quick', quick.query, quick.result);
+                    showToast('Saved to history');
+                });
+            }
+
+            function renderClear() {
+                let html = `<div class="field-label"><i data-feather="trash-2"></i> OVER THINKING CLEANER</div>`;
+                html += `<div class="mode-description">Turn messy thoughts into a clear problem, solution, and action step.</div>`;
+                html += `<textarea id="clearInput" rows="4" placeholder="Write messy thoughts...">${clear.thoughts}</textarea>`;
+                html += `<button class="btn" id="clearBtn" ${clear.loading ? 'disabled' : ''}><i data-feather="filter"></i> ${clear.loading ? 'Thinking...' : 'Clear the fog'}</button>`;
+
+                if (clear.result) {
+                    html += `<div class="result-block">`;
+                    html += `<div><span style="color:#a2b9f2;">Problem</span><div class="result-main">${clear.result.problem}</div></div>`;
+                    html += `<div style="margin-top: 12px;"><span style="color:#a2b9f2;">Simple solution</span><div class="reason" style="color:#c6e0c6;">${clear.result.solution}</div></div>`;
+                    html += `<div style="margin-top: 12px;"><span style="color:#a2b9f2;">One action step</span><div class="reason" style="color:#ffd6a8;">${clear.result.action}</div></div>`;
+                    html += `<div class="flex-row justify-end" style="margin-top: 12px;">`;
+                    html += `<span class="save-btn" id="saveClear"><i data-feather="bookmark"></i> Save</span>`;
+                    html += `</div></div>`;
+                }
+
+                document.getElementById('dynamicContent').innerHTML = html;
+                feather.replace();
+                attachClearListeners();
+            }
+
+            function attachClearListeners() {
+                document.getElementById('clearInput')?.addEventListener('input', e => clear.thoughts = e.target.value);
+                document.getElementById('clearBtn')?.addEventListener('click', async () => {
+                    if (!clear.thoughts.trim()) { alert('Write something'); return; }
+                    clear.loading = true;
+                    renderClear();
+                    try {
+                        const system = "You are an overthinking cleaner. Extract from the user's thoughts: the core problem, a simple solution, and one actionable step. Output JSON with keys: problem, solution, action. Keep each very short (under 15 words).";
+                        const reply = await callOpenRouter([{ role: 'user', content: clear.thoughts }], system, 0.3, 300);
+                        let parsed;
+                        try {
+                            parsed = JSON.parse(reply);
+                        } catch (e) {
+                            console.warn('JSON parse failed, using fallback', reply);
+                            parsed = { problem: 'Unclear thoughts', solution: 'Take a break', action: 'Write one sentence' };
+                        }
+                        clear.result = parsed;
+                    } catch (e) {
+                        console.error(e);
+                        alert('AI error: ' + e.message);
+                        clear.result = { problem: 'Overthinking', solution: 'Focus on facts', action: 'Write next step' };
+                    } finally {
+                        clear.loading = false;
+                        renderClear();
+                    }
+                });
+                document.getElementById('saveClear')?.addEventListener('click', () => {
+                    if (clear.result) {
+                        saveToHistory('Clear', clear.thoughts, clear.result.problem);
+                        showToast('Saved to history');
+                    }
+                });
+            }
+
+            function renderHistory() {
+                let html = `<div class="field-label"><i data-feather="book-open"></i> DECISION HISTORY</div>`;
+                html += `<div class="mode-description">Review your past decisions and insights.</div>`;
+                html += `<div class="history-scroll">`;
+                if (historyItems.length === 0) {
+                    html += `<div class="micro-text text-center">No saved decisions yet.</div>`;
+                } else {
+                    historyItems.forEach(item => {
+                        html += `<div class="history-item">`;
+                        html += `<div class="history-mode">${item.mode} · ${item.timestamp}</div>`;
+                        html += `<div class="history-decision">${item.output}</div>`;
+                        html += `<div class="history-meta">“${item.input}”</div>`;
+                        html += `</div>`;
+                    });
+                }
+                html += `</div>`;
+                document.getElementById('dynamicContent').innerHTML = html;
+                feather.replace();
+            }
+
+            function renderCurrentMode() {
+                switch (currentMode) {
+                    case 'smart': renderSmart(); break;
+                    case 'compare': renderCompare(); break;
+                    case 'quick': renderQuick(); break;
+                    case 'clear': renderClear(); break;
+                    case 'history': renderHistory(); break;
+                    default: renderSmart();
+                }
+            }
+
+            const tabs = document.querySelectorAll('.mode-tab');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    const mode = tab.dataset.mode;
+                    if (!mode || mode === currentMode) return;
+                    switch (mode) {
+                        case 'smart': resetSmart(); break;
+                        case 'compare': resetCompare(); break;
+                        case 'quick': resetQuick(); break;
+                        case 'clear': resetClear(); break;
+                    }
+                    tabs.forEach(t => t.classList.remove('active'));
+                    tab.classList.add('active');
+                    currentMode = mode;
+                    renderCurrentMode();
+                });
+            });
+
+            renderCurrentMode();
+        })();
+    </script>
+</body>
+</html>
